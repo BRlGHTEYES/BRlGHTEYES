@@ -29,7 +29,7 @@ toxic monoshippers
 </details>
 
 
-![](https://komarev.com/ghpvc/?username=your-github-username&label=TIX&style=plastic&color=d9961a&base=345&abbreviated=true)
+![](https://komarev.com/ghpvc/?username=BRlGHTEYES&label=TIX&style=plastic&color=d9961a&base=345&abbreviated=true)
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=qia1e2y81v4xkyru6e1phdng5&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=983a5a&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=qia1e2y81v4xkyru6e1phdng5&redirect=true)
