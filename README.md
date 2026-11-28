@@ -1,4 +1,4 @@
-placeholder until i care enough to fix it
+work in progress until i care enough to fix it
 
 cuddles are always welcome & i love cuddle piles :)
 
