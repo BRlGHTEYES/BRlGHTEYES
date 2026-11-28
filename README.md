@@ -1,7 +1,8 @@
 placeholder until i care enough to fix it
 
-cuddles are always welcome, and i love cuddle piles :)
-i dont mind being covered in cuddles just dont cover me entirely ^^
+cuddles are always welcome & i love cuddle piles :)
+
+i dont mind being covered during cuddles just dont cover me entirely ^^
 
 <details>
   <summary>BYI</summary>
