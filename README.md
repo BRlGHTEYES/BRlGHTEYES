@@ -7,7 +7,7 @@ i dont mind being covered during cuddles just dont cover me entirely ^^
 <details>
   <summary>BYI</summary>
 i typically am offtab and have pub chat disabled, so its best to whisper if you want to interact
-  
+
 i'm a minor, idc if adults int but don't try to befriend me or get close with me
 
 i have a boyfriend, keep flirting to a minimum
