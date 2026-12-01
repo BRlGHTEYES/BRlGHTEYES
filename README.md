@@ -7,8 +7,10 @@ i dont mind being covered during cuddles just dont cover me entirely ^^
 <details>
   <summary>BYI</summary>
   
-i typically am offtab and have pub chat disabled, so its best to whisper if you want to interact
+i typically am offtab and have pub chat disabled, so its best to whisper if you want to interact 
 
+
+sorry if i miss your msg & don't reply, its not personal i promise, i'm just afk a lot T_T
 
 ships are free to int, just don't be weird
 
